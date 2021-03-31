@@ -1,1 +1,1 @@
-This plugin has no other plugins as prerequisites
+This plugin has no other plugins as prerequisites.
