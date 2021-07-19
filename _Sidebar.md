@@ -5,3 +5,4 @@
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
+* [[API]]
