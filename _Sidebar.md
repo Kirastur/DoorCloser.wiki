@@ -6,3 +6,4 @@
 * [[Permissions]]
 * [[Configuration]]
 * [[API]]
+* [[Credits]]
