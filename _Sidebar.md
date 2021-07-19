@@ -7,3 +7,4 @@
 * [[Configuration]]
 * [[API]]
 * [[Credits]]
+* [[Final Remarks]]
