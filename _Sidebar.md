@@ -2,3 +2,4 @@
 * [[Plugin Prerequisits]]
 * [[Business Logic]]
 * [[Usage example]]
+* [[Commands]]
